@@ -29,3 +29,29 @@ trace-source-sha256: 4e89c72476737872c1062e55edcf1745f77f52b5d7ed766f6a353eda156
 
 原始对话：/Users/haodong/.codex/sessions/2026/12/05/rollout-2026-12-05T13-16-05-01a244a1-8411-7e10-8d9e-18f5fb31e94a.jsonl
 <!-- trace-finalize cc8b5c7718d38247d67a2995061fa3b657e85758fbf61bcf43e0911180d04ed6 -->
+
+## 2026-12-05 23:03 微信图文重试后保留待补
+
+记录：Codex（在场摘要）｜ session 01a244a1-8411-7e10-8d9e-18f5fb31e94a
+trace-user-count: 3
+trace-source-sha256: b959a7c16559f69c7607de7b6fdc8c97c84b9fae3fd580456acfbd96da59d124
+
+### 结论
+
+当晚按本人要求重开 5 个微信图文验证页。5 个标签都在原文加载前关闭，新增剪藏 0 条。按本人要求保留待补。
+
+### 证据
+
+- 运行记录为 `obsidian-web-clipper-ingest/local/runs/2026-12-05T15-00-12-005Z/manifest.json`。逐条状态更新到本机 `obsidian-web-clipper-ingest/local/intake/2026-1205/final-verification.json` 和 `待补清单.md`。
+- 从原任务的 PWE 输入通道取回本人提出的重试请求。核对该输入事项退出待处理状态。之后本人在本场聊天要求留到下次。
+
+### 风险
+
+5 条图文的正文仍无法回读。补录取决于下次能否打开微信原文。
+
+### 下一步
+
+下次处理剪藏时检查这 5 条图文能否补录。
+
+原始对话：/Users/haodong/.codex/sessions/2026/12/05/rollout-2026-12-05T13-16-05-01a244a1-8411-7e10-8d9e-18f5fb31e94a.jsonl
+<!-- trace-finalize 94ef3f55b6f271043d6e7c91670c047bddabf6d97ca1e28e987b4b3533bcfcff -->
