@@ -1,6 +1,12 @@
 # ProjectProgress
 
-*更新于 2026-12-05T23:03:40+08:00 · 记录者 Codex*
+*更新于 2026-12-06T20:16:00+08:00 · 记录者 Codex*
+
+## 2026-12-06 微信原生转发到 ClawBot
+
+- Mac 上的 `wechat-filehelper-macos-ingest/scripts/forward-clawbot-iphone.js` 可通过 iPhone 镜像点微信原生转发菜单。视觉识别只定位控件和核对发送卡片。默认预演，加 `--send` 才确认发送。
+- 20:08 发送一篇公众号文章。20:14 PWE 收到一条同标题卡片。现有 Web Clipper 写入 Obsidian，正文、摘要和来源通过回读。20:15 Harness 自动接单。
+- 视频号从微信的分享菜单也走到了 ClawBot 选项。本轮停在发送前。手机小圆点触发、备注和视频自动分流仍待验收。
 
 ## 2026-12-05 微信剪藏与 KCL 线索（31/36 条微信链接已入库）
 
